@@ -1,5 +1,5 @@
 {
-  "spec_version": "2026-11-16",
+  "spec_version": "2026-12-05",
   "categories": [
     {
       "name": "Medicina",
@@ -217,11 +217,11 @@
             },
             {
               "id": "librepathology_en_all_maxi",
-              "version": "2026-09",
+              "version": "2026-11",
               "title": "LibrePathology (en inglés)",
               "description": "Referencia de patología para identificar enfermedades",
-              "url": "https://download.kiwix.org/zim/other/librepathology_en_all_maxi_2026-09.zim",
-              "size_mb": 95
+              "url": "https://download.kiwix.org/zim/other/librepathology_en_all_maxi_2026-11.zim",
+              "size_mb": 76
             },
             {
               "id": "ted_mul_public-health",
@@ -346,11 +346,11 @@
             },
             {
               "id": "canadian-prepper_en_bugoutconcepts",
-              "version": "2026-08",
+              "version": "2026-11",
               "title": "Canadian Prepper: Bug Out Concepts (en inglés)",
               "description": "Estrategias y planificación para evacuaciones de emergencia",
-              "url": "https://download.kiwix.org/zim/videos/canadian-prepper_en_bugoutconcepts_2026-08.zim",
-              "size_mb": 2886
+              "url": "https://download.kiwix.org/zim/videos/canadian-prepper_en_bugoutconcepts_2026-11.zim",
+              "size_mb": 2753
             },
             {
               "id": "urban-prepper_en_all",
@@ -418,10 +418,10 @@
             },
             {
               "id": "100r.co_en_all",
-              "version": "2026-08",
+              "version": "2026-11",
               "title": "Hundred Rabbits (en inglés)",
               "description": "Notas de campo sobre vida de baja tecnología: energía solar, agua, comida y reparaciones tras una década fuera de la red",
-              "url": "https://download.kiwix.org/zim/zimit/100r.co_en_all_2026-08.zim",
+              "url": "https://download.kiwix.org/zim/zimit/100r.co_en_all_2026-11.zim",
               "size_mb": 169
             },
             {
@@ -515,11 +515,11 @@
             },
             {
               "id": "phet_es_all",
-              "version": "2026-08",
+              "version": "2026-11",
               "title": "Simulaciones PhET",
               "description": "Simulaciones interactivas de física, química, biología y matemática",
-              "url": "https://download.kiwix.org/zim/phet/phet_es_all_2026-08.zim",
-              "size_mb": 109
+              "url": "https://download.kiwix.org/zim/phet/phet_es_all_2026-11.zim",
+              "size_mb": 106
             },
             {
               "id": "ted_mul_ted-en-espanol",
@@ -1142,11 +1142,11 @@
             },
             {
               "id": "freecodecamp_en_all",
-              "version": "2026-08",
+              "version": "2026-11",
               "title": "freeCodeCamp (en inglés)",
               "description": "Tutoriales interactivos de programación: JavaScript, algoritmos y estructuras de datos",
-              "url": "https://download.kiwix.org/zim/freecodecamp/freecodecamp_en_all_2026-08.zim",
-              "size_mb": 8
+              "url": "https://download.kiwix.org/zim/freecodecamp/freecodecamp_en_all_2026-11.zim",
+              "size_mb": 11
             }
           ]
         },
